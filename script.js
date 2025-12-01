@@ -184,6 +184,11 @@ const records = [
         spotifyUrl: "https://open.spotify.com/embed/album/3CooFtn84cBTR3rmfkda5v?utm_source=generator",
         note: "I wanted to bring the snow home, but then it was just a cup of water. I forgot it in the back of the freezer",
     },
+    {
+        coverImage: "records/gecs.jpg",
+        spotifyUrl: "https://open.spotify.com/embed/album/2uhB1KivbFnlkARpbd0Cvu?utm_source=generator",
+        note: "it's just an anthropological study for lucy",
+    },
 ];
   
 function shuffle(array) {

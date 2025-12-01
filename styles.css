@@ -111,26 +111,11 @@ main {
 .record-back {
     background: #050508;
     transform: rotateY(180deg);
-    padding: 0.6rem;
+    padding: 0.7rem;
     display: flex;
     flex-direction: column;
     gap: 0.4rem;
-}
-
-.record-back-header {
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-    font-size: 0.8rem;
-}
-
-.record-back-header .record-title {
-    font-size: 0.9rem;
-}
-
-.record-tagline {
-    opacity: 0.7;
-    font-size: 0.75rem;
+    font-size: 0.9em;
 }
 
 .spotify-link {

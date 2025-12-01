@@ -179,6 +179,11 @@ const records = [
         spotifyUrl: "https://open.spotify.com/embed/album/5XpEKORZ4y6OrCZSKsi46A?utm_source=generator",
         note: "I hope coco survives the mountains. these google drive files are quite large",
     },
+    {
+        coverImage: "records/lsd.jpg",
+        spotifyUrl: "https://open.spotify.com/embed/album/3CooFtn84cBTR3rmfkda5v?utm_source=generator",
+        note: "I wanted to bring the snow home, but then it was just a cup of water. I forgot it in the back of the freezer",
+    },
 ];
   
 function shuffle(array) {

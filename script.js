@@ -194,6 +194,11 @@ const records = [
         spotifyUrl: "https://open.spotify.com/embed/album/4XeXakYMww3mJCPsTrYjBl?utm_source=generator",
         note: "my ratwife connie",
     },
+    {
+        coverImage: "records/gec.jpg",
+        spotifyUrl: "https://open.spotify.com/embed/album/2uhB1KivbFnlkARpbd0Cvu?utm_source=generator",
+        note: "I'll never update this",
+    },
 ];
   
 function shuffle(array) {

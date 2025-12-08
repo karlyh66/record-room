@@ -189,6 +189,11 @@ const records = [
         spotifyUrl: "https://open.spotify.com/embed/album/2uhB1KivbFnlkARpbd0Cvu?utm_source=generator",
         note: "it's just an anthropological study for lucy",
     },
+    {
+        coverImage: "records/ratstallion.jpg",
+        spotifyUrl: "https://open.spotify.com/embed/album/4XeXakYMww3mJCPsTrYjBl?utm_source=generator",
+        note: "my ratwife connie",
+    },
 ];
   
 function shuffle(array) {

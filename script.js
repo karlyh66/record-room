@@ -199,6 +199,11 @@ const records = [
         spotifyUrl: "https://open.spotify.com/embed/album/2uhB1KivbFnlkARpbd0Cvu?utm_source=generator",
         note: "I'll never update this",
     },
+    {
+        coverImage: "records/stroke.jpg",
+        spotifyUrl: "https://open.spotify.com/embed/album/2xkZV2Hl1Omi8rk2D7t5lN?utm_source=generator",
+        note: "let me guess, you like the strokes? typical",
+    },
 ];
   
 function shuffle(array) {

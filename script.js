@@ -140,11 +140,6 @@ const records = [
         note: "josh writes about chess in a booklet. every year the kids read it and hope to meet the captains, but the crowd shrinks",
     },
     {
-        coverImage: "records/jaws.jpg",
-        spotifyUrl: "https://open.spotify.com/embed/album/5Am1LFOFRwS94TaVzrFQwZ?utm_source=generator",
-        note: "in this courtyard, the cherry blossom tree sways violently. it's all blurry on this camera. as if animated, a shower of pink. homework calls",
-    },
-    {
         coverImage: "records/muse.jpg",
         spotifyUrl: "https://open.spotify.com/embed/album/2Eq6RyxCm7qEAF2YLOxa4s?utm_source=generator",
         note: "every song sounds the same, simon and I agree. still, I hum to myself. mussolini's dead, says the security guard",
@@ -197,12 +192,12 @@ const records = [
     {
         coverImage: "records/gec.jpg",
         spotifyUrl: "https://open.spotify.com/embed/album/2uhB1KivbFnlkARpbd0Cvu?utm_source=generator",
-        note: "I'll never update this",
+        note: "in this courtyard, the cherry blossom tree sways violently. it's all blurry on this camera. as if animated, a shower of pink. homework calls",
     },
     {
-        coverImage: "records/stroke.jpg",
-        spotifyUrl: "https://open.spotify.com/embed/album/2xkZV2Hl1Omi8rk2D7t5lN?utm_source=generator",
-        note: "let me guess, you like the strokes? typical",
+        coverImage: "records/patch.jpg",
+        spotifyUrl: "https://open.spotify.com/embed/album/09tAXKyV0illw8Wl5NnMT7?utm_source=generator",
+        note: "you can care so much and still completely miss each other. after all the people this city is still empty and she asks him all the wrong questions",
     },
 ];
   

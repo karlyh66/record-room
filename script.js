@@ -115,9 +115,9 @@ const records = [
         note: "jess sits in the empty dining hall with me. everyone's moving out east. I can't stop looking that way",
     },
     {
-        coverImage: "records/revenge.jpg",
-        spotifyUrl: "https://open.spotify.com/embed/album/3DuiGV3J09SUhvp8gqNx8h?utm_source=generator",
-        note: "heavyn help me",
+        coverImage: "records/haley.png",
+        spotifyUrl: "https://open.spotify.com/embed/album/4I8BEAiq1kPqRRlvWLTo5B?utm_source=generator",
+        note: "dusk pinks peek through this rain. the pattern takes me back to a small room in jeju and a pdf of e.m.",
     },
     {
         coverImage: "records/huron.jpg",
